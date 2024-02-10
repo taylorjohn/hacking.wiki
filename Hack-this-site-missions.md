@@ -318,10 +318,5 @@ I made a quick python file to solve this
 
 
 
-`Decrypted: 4095dc27`
 
-
-
-## Realistic Missions
-
-1. **Mission 1**
+2. **Mission 2**
