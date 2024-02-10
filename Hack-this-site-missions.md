@@ -1,3 +1,6 @@
+# Concepts for Hack This Site Missions
+
+
 **Buffer Overflow**
 
 	•	Realistic Mission 15
@@ -198,3 +201,11 @@
    - Example: Injecting an external entity into an XML document to read sensitive files on the server.
 
  
+
+## Basic
+
+4.
+
+`<input type="hidden" name="to" value="sam@hackthissite.org" />`
+
+Change email "sam@hackthissite.org" to one you have access to (a throwaway one in practice) and the form will mail you the password to your@email.com.
