@@ -391,11 +391,55 @@ boom!!
 10.
 
 
+edit cookie from No to Yes
+
+
+<img width="864" alt="Screenshot 2024-02-10 at 1 58 19 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/e6cb33d7-c6f4-4009-90f2-58bb673989bc">
+
+
+save cooke and submit.
+
+you can also do this by intercepting and forwarding the cookie. will add this method later.
+
 
 11.
 
 
+All Elton John Songs
 
+Eventually https://www.hackthissite.org/missions/basic/11/e/ works. 
+Click through the ensuing directories you discover and you'll end up at https://www.hackthissite.org/missions/basic/11/e/l/t/o/n/. 
+his directory seems empty, but try accessing the .htaccess file at https://www.hackthissite.org/missions/basic/11/e/l/t/o/n/.htaccess.
+
+knowledge of the .htaccess file comes in handy here. used to block google and other bots from crawling and indexing files on your site.
+
+    `IndexIgnore DaAnswer.* .htaccess
+
+    <Files .htaccess>
+
+    require all granted
+
+    </Files>`
+
+goto https://www.hackthissite.org/missions/basic/11/e/l/t/o/n/DaAnswer/
+
+<img width="815" alt="Screenshot 2024-02-10 at 2 10 19 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/22f0fee9-1ac3-4999-8628-ef6304b64892">
+
+says
+
+`The answer is available! Just look a little harder.`
+
+
+
+which is a stupid riddle for the password being 'available'
+
+
+got https://www.hackthissite.org/missions/basic/11/index.php
+
+to enter it
+
+
+boom Basic is completed
 
 ## Realistic Missions
 
