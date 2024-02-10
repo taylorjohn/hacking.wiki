@@ -204,7 +204,7 @@
 
 ## Basic
 
-4.
+4. **HTML Tampering**
 
 `<input type="hidden" name="to" value="sam@hackthissite.org" />`
 
