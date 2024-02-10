@@ -306,22 +306,17 @@ I made a quick python file to solve this
 
 <img width="973" alt="Screenshot 2024-02-10 at 1 13 21 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/3fcc65af-d7f8-4f0f-b1c4-a7f671c99233">
 
-`def decrypt(encrypted):
-    decrypted = ""
-    for i, char in enumerate(encrypted):
-        # ASCII value of the character
-        ascii_val = ord(char)
-        # Reverse transformation
-        decrypted_ascii = ascii_val - i
-        # Convert back to character
-        decrypted += chr(decrypted_ascii)
-    return decrypted
 
-# Test the decryption function
-encrypted_string = "41;8hh8>"
-decrypted_string = decrypt(encrypted_string)
-print("Decrypted:", decrypted_string)
-`
+
+`Decrypted: 4095dc27`
+
+
+
+## Realistic Missions
+
+1. **Mission 1**
+
+
 
 `Decrypted: 4095dc27`
 
