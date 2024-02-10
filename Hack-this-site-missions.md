@@ -212,6 +212,26 @@ view source
 
 <img width="1209" alt="hackthissite basic level 1" src="https://github.com/taylorjohn/hacking/assets/13502439/50116736-e3ab-4b49-ac51-820cc1051b61">
 
+2. **Basic HTML**
+
+
+Network Security Sam set up a password protection script. He made it load the real password from an unencrypted text file and compare it to the password the user enters. However, he neglected to upload the password file...
+
+
+3. **tt**
+
+`<input type="hidden" name="file" value="password.php" />`
+
+goto 
+
+https://www.hackthissite.org/missions/basic/3/password.php
+
+view source 
+
+`<body>2694e834</body>`
+
+the password is '2694e834'
+
 4. **HTML Tampering**
 
 `<input type="hidden" name="to" value="sam@hackthissite.org" />`
