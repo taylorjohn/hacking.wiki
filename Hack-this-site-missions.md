@@ -271,6 +271,61 @@ Password reminder successfully sent to your@email.com
 <img width="803" alt="Screenshot 2024-02-10 at 12 48 59 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/e1385206-12c0-4e8a-ac16-08f5f3f152b9">
 
 
+6.
+
+
+Network Security Sam has encrypted his password. The encryption system is publically available and can be accessed with this form:
+
+Please enter a string to have it encrypted.
+
+[         ] [ Encrypt ]
+
+You have recovered his encrypted password. It is:
+
+`41;8hh8>`
+
+Decrypt the password and enter it below to advance to the next level.
+
+Password:
+
+[         ] [ Decrypt ]
+
+so enter so characters like 'aaaaa' becomes
+
+Your encrypted string is: 'abcde'
+
+ok lets analyze this for a pattern.
+
+so a +0 then a+1, then a+2 then a+3 you see where this going a+4
+
+so to decrypt or reverse the ascii value we need to do the reverse a-0, then b-1 then c-2, then d-3 and finally e-4
+
+and we get back to 'aaaaa'
+
+I made a quick python file to solve this
+
+<img width="973" alt="Screenshot 2024-02-10 at 1 13 21 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/3fcc65af-d7f8-4f0f-b1c4-a7f671c99233">
+
+`def decrypt(encrypted):
+    decrypted = ""
+    for i, char in enumerate(encrypted):
+        # ASCII value of the character
+        ascii_val = ord(char)
+        # Reverse transformation
+        decrypted_ascii = ascii_val - i
+        # Convert back to character
+        decrypted += chr(decrypted_ascii)
+    return decrypted
+
+# Test the decryption function
+encrypted_string = "41;8hh8>"
+decrypted_string = decrypt(encrypted_string)
+print("Decrypted:", decrypted_string)
+`
+
+`Decrypted: 4095dc27`
+
+
 
 ## Realistic Missions
 
