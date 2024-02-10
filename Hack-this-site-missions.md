@@ -208,17 +208,27 @@
 
 1. **Basic HTML**
 
+Basic Level 1
+
 view source
 
 <img width="1209" alt="hackthissite basic level 1" src="https://github.com/taylorjohn/hacking/assets/13502439/50116736-e3ab-4b49-ac51-820cc1051b61">
 
 2. **Basic HTML**
 
+Basic Level 2
 
 Network Security Sam set up a password protection script. He made it load the real password from an unencrypted text file and compare it to the password the user enters. However, he neglected to upload the password file...
 
+Dude never upload password file so **just hit submit with blank field**. If you put in a password it will fail. I doubt this will be the case in real life but never hurts to try all possible avenues.
 
-3. **tt**
+3. **Basic HTML**
+
+Basic Level 3
+
+This time Network Security Sam remembered to upload the password file, but there were deeper problems than that.
+
+view source 
 
 `<input type="hidden" name="file" value="password.php" />`
 
