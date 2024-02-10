@@ -247,6 +247,22 @@ the password is '2694e834'
 `<input type="hidden" name="to" value="sam@hackthissite.org" />`
 
 Change email "sam@hackthissite.org" to one you have access to (a throwaway one in practice) and the form will mail you the password to your@email.com.
+**(Note: If this is not the email address on your HackThisSite profile, no email will actually be sent.)**
+
+<img width="631" alt="Screenshot 2024-02-10 at 12 53 04 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/3ae9e082-5d70-49c7-8064-8b5307138540">
+
+
+5. **HTML Tampering**
+
+<input type="hidden" name="to" value="sam@hackthissite.org" />
+
+Change email "[sam@hackthissite.org](mailto:sam@hackthissite.org)" to one you have access to (a throwaway one in practice) and the form will mail you the password to [your@email.com](mailto:your@email.com).
+
+Password reminder successfully sent to your@email.com
+
+**(Note: If this is not the email address on your HackThisSite profile, no email will actually be sent.)**
+<img width="803" alt="Screenshot 2024-02-10 at 12 48 59 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/e1385206-12c0-4e8a-ac16-08f5f3f152b9">
+
 
 ## Realistic Missions
 
