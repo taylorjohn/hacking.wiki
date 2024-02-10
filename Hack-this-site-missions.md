@@ -1,4 +1,6 @@
-# Concepts for Hack This Site Missions
+# Concepts
+
+## Concepts for Hack This Site Missions
 
 
 **Buffer Overflow**
