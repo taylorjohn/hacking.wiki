@@ -483,6 +483,31 @@ try ' should give sql error if it does then you can do infection to bypass
 
 enter to bypass them
 
+3.
+
+
+<!--Note to the webmasterThis website has been hacked, but not totally destroyed. The old website is still up. I simply copied the old index.html file to oldindex.html and remade this one. Sorry about the inconvenience.-->
+
+https://www.hackthissite.org/missions/realistic/3/oldindex.html
+
+view and copy source
+
+
+
+https://www.hackthissite.org/missions/realistic/3/submitpoems.php
+
+as the title of the poem
+
+`../index.html`
+
+
+paste the source-code as poem
+
+
+4.
+
+
+
 9. 
 
 sign in using you friends credentials 
