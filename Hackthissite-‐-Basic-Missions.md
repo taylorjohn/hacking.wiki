@@ -1,6 +1,6 @@
 ## Basic Missions
 
-1. **Basic HTML**
+#1. **Basic HTML**
 
 Basic Level 1
 
@@ -8,7 +8,7 @@ view source
 
 <img width="1209" alt="hackthissite basic level 1" src="https://github.com/taylorjohn/hacking/assets/13502439/50116736-e3ab-4b49-ac51-820cc1051b61">
 
-2. **Basic HTML**
+#2. **Basic HTML**
 
 Basic Level 2
 
