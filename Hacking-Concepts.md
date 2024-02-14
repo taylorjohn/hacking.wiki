@@ -127,7 +127,9 @@ Exploiting a vulnerability to execute arbitrary commands on a system.
 Accessing files or directories outside of the web server's root directory.  
    Example: Changing a URL parameter to navigate to sensitive system files.
 
-## 3. **Privilege escalation**: Elevating user privileges to gain unauthorized access.  
+## 3. **Privilege escalation**: 
+
+Elevating user privileges to gain unauthorized access.  
    Example: Exploiting a flaw to upgrade from a regular user to an administrator.
 
 ## 4. **Hidden links**: 
@@ -135,7 +137,9 @@ Accessing files or directories outside of the web server's root directory.
 Links embedded in a webpage's source code but not visible on the page.  
    Example: Embedding links to malicious sites disguised as legitimate ones.
 
-## 5. **Understanding account permissions**: Understanding and exploiting the level of access granted to a user account.  
+## 5. **Understanding account permissions**: 
+
+Understanding and exploiting the level of access granted to a user account.  
    Example: Exploiting a misconfigured account to access sensitive data.
 
 ## 6. **Exploiting weak passwords**: 
