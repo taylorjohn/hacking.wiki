@@ -1,6 +1,6 @@
 ## Basic Missions
 
-## 1. **Basic HTML**
+## Mission 1. **Basic HTML**
 
 Basic Level 1
 
@@ -8,7 +8,7 @@ view source
 
 <img width="1209" alt="hackthissite basic level 1" src="https://github.com/taylorjohn/hacking/assets/13502439/50116736-e3ab-4b49-ac51-820cc1051b61">
 
-## 2. **Basic HTML**
+## Mission 2. **Basic HTML**
 
 Basic Level 2
 
@@ -16,7 +16,7 @@ Network Security Sam set up a password protection script. He made it load the re
 
 Dude never upload password file so **just hit submit with blank field**. If you put in a password it will fail. I doubt this will be the case in real life but never hurts to try all possible avenues.
 
-3. **Basic HTML**
+## Mission 3. **Basic HTML**
 
 Basic Level 3
 
@@ -36,7 +36,7 @@ view source
 
 the password is '2694e834'
 
-4. **HTML Tampering**
+## Mission 4. **HTML Tampering**
 
 `<input type="hidden" name="to" value="sam@hackthissite.org" />`
 
@@ -50,7 +50,7 @@ Change email "sam@hackthissite.org" to one you have access to (a throwaway one i
 
 
 
-5. **HTML Tampering**
+## Mission 5. **HTML Tampering**
 
 <input type="hidden" name="to" value="sam@hackthissite.org" />
 
@@ -65,7 +65,7 @@ Password reminder successfully sent to your@email.com
 <img width="803" alt="Screenshot 2024-02-10 at 12 48 59 PM" src="https://github.com/taylorjohn/hacking/assets/13502439/e1385206-12c0-4e8a-ac16-08f5f3f152b9">
 
 
-6.
+## Mission 6.
 
 
 Network Security Sam has encrypted his password. The encryption system is publically available and can be accessed with this form:
@@ -105,7 +105,7 @@ I made a quick python file to solve this
 `Decrypted: 4095dc27`
 
 
-7. **Command Injection**
+## Mission 7. **Command Injection**
 
 Basic Mission 7
 
@@ -134,7 +134,7 @@ there its is hanging out in there
 `k1kh31b1n55h.php`
 
 
-8. **Server Side Includes (SSI). **
+## Mission 8. **Server Side Includes (SSI). **
 
 Injection of following code to the input text field in the form :
 
@@ -158,7 +158,7 @@ and you get the password '4676ffe4'
 
 
 
-9.
+## Mission 9.
 
 Same vulnerability can be used from previous mission however you will need to go back to mission 8 and navigate into mission 9
 
@@ -182,7 +182,7 @@ and you will see the password.
 
 boom!!
 
-10.
+## Mission 10.
 
 
 edit cookie from No to Yes
@@ -196,7 +196,7 @@ save cooke and submit.
 you can also do this by intercepting and forwarding the cookie. will add this method later.
 
 
-11.
+## Mission 11.
 
 
 All Elton John Songs
