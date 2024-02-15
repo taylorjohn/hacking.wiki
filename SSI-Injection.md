@@ -78,3 +78,13 @@ SSI (Server-side Include) injection is a vulnerability that allows attackers to 
   - `<!--#exec cmd="cd C:\admin\dir" -->`: Access directories.
 
 By understanding SSI directives and the risk of injection attacks, developers can implement proper input validation and security measures to safeguard web applications against exploitation.
+
+**Preventing SSI Injection:**
+
+1. **Input Validation:** Validate and sanitize user input to prevent injection attacks.
+2. **Output Encoding:** Encode user-supplied data included in server-side scripts to prevent execution.
+3. **Disable Unnecessary Directives:** Limit the use of SSI directives to minimize attack surface.
+4. **Security Audits:** Regularly audit and test application security to identify and mitigate vulnerabilities.
+
+By understanding SSI injection and implementing appropriate security measures, web applications can protect against this type of exploit, safeguarding sensitive data and server integrity.
+
